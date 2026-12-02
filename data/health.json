@@ -1,10 +1,10 @@
 {
   "NOT_Binance": true,
   "billing": "public_standard_GitHub_Actions_expected_free_actual_billing_unverified",
-  "checked_at_utc": "2026-12-01T06:47:11Z",
-  "data_sha256": "72fae5b8e33f0b4aa6fdfddc27caff7a87fc3712c6def4b2ff54e68400953946",
+  "checked_at_utc": "2026-12-02T04:21:33Z",
+  "data_sha256": "1e9aee139d298814507023304e5d44e57108c49497180606283856001b4eb743",
   "forecast_mode": "UNVALIDATED_TECHNICAL_BASELINE_NO_MACRO_QUALITY_GATE",
-  "latest_synchronized_hour": "2026-12-01T06:00:00Z",
+  "latest_synchronized_hour": "2026-12-02T04:00:00Z",
   "market_venue": "KrakenSpot",
   "new_prediction_ids": [],
   "new_predictions": 0,
