@@ -2350,5 +2350,29 @@
     "hit": true,
     "predicted_label": "DOWN",
     "target_utc": "2026-12-04T23:00:00Z"
+  },
+  {
+    "absolute_move_pct": 1.59493,
+    "actual_label": "UP",
+    "actual_price": 0.7319,
+    "baseline_hit": false,
+    "baseline_label": "FLAT",
+    "evaluated_on_utc": "2026-12-05T14:00:00Z",
+    "forecast_id": "KRAKEN-SPOT-XRP-1796443200-1h-v2.2",
+    "hit": false,
+    "predicted_label": "DOWN",
+    "target_utc": "2026-12-05T05:00:00Z"
+  },
+  {
+    "absolute_move_pct": 3.7673,
+    "actual_label": "UP",
+    "actual_price": 0.74755,
+    "baseline_hit": false,
+    "baseline_label": "DOWN",
+    "evaluated_on_utc": "2026-12-05T14:00:00Z",
+    "forecast_id": "KRAKEN-SPOT-XRP-1796443200-4h-v2.2",
+    "hit": false,
+    "predicted_label": "DOWN",
+    "target_utc": "2026-12-05T08:00:00Z"
   }
 ]
