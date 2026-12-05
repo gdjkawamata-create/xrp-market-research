@@ -3722,5 +3722,43 @@
     "source_host": "https://api.kraken.com",
     "target_close_epoch": 1796425200,
     "target_close_utc": "2026-12-04T23:00:00Z"
+  },
+  {
+    "NOT_A_TRADE_SIGNAL": true,
+    "baseline_direction": "FLAT",
+    "context": "technical_only_no_verified_news_or_OI",
+    "created_at_utc": "2026-12-05T04:16:36Z",
+    "direction": "DOWN",
+    "flat_threshold_return": 0.005,
+    "forecast_id": "KRAKEN-SPOT-XRP-1796443200-1h-v2.2",
+    "horizon_hours": 1,
+    "input_latest_1h_close": "2026-12-05T04:00:00Z",
+    "market": "KrakenSpot:XRPUSDT",
+    "model_version": "technical_only_v2_frozen",
+    "reference_close_epoch": 1796443200,
+    "reference_close_utc": "2026-12-05T04:00:00Z",
+    "reference_price": 0.72041,
+    "source_host": "https://api.kraken.com",
+    "target_close_epoch": 1796446800,
+    "target_close_utc": "2026-12-05T05:00:00Z"
+  },
+  {
+    "NOT_A_TRADE_SIGNAL": true,
+    "baseline_direction": "DOWN",
+    "context": "technical_only_no_verified_news_or_OI",
+    "created_at_utc": "2026-12-05T04:16:36Z",
+    "direction": "DOWN",
+    "flat_threshold_return": 0.005,
+    "forecast_id": "KRAKEN-SPOT-XRP-1796443200-4h-v2.2",
+    "horizon_hours": 4,
+    "input_latest_1h_close": "2026-12-05T04:00:00Z",
+    "market": "KrakenSpot:XRPUSDT",
+    "model_version": "technical_only_v2_frozen",
+    "reference_close_epoch": 1796443200,
+    "reference_close_utc": "2026-12-05T04:00:00Z",
+    "reference_price": 0.72041,
+    "source_host": "https://api.kraken.com",
+    "target_close_epoch": 1796457600,
+    "target_close_utc": "2026-12-05T08:00:00Z"
   }
 ]
