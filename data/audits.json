@@ -2422,5 +2422,17 @@
     "hit": true,
     "predicted_label": "DOWN",
     "target_utc": "2026-12-14T23:00:00Z"
+  },
+  {
+    "absolute_move_pct": 1.11736,
+    "actual_label": "UP",
+    "actual_price": 0.75293,
+    "baseline_hit": false,
+    "baseline_label": "DOWN",
+    "evaluated_on_utc": "2026-12-16T08:00:00Z",
+    "forecast_id": "KRAKEN-SPOT-XRP-1797350400-4h-v2.2",
+    "hit": false,
+    "predicted_label": "DOWN",
+    "target_utc": "2026-12-15T20:00:00Z"
   }
 ]
