@@ -1,13 +1,15 @@
 {
   "NOT_Binance": true,
   "billing": "public_standard_GitHub_Actions_expected_free_actual_billing_unverified",
-  "checked_at_utc": "2026-12-24T22:47:37Z",
-  "data_sha256": "51490166b45b466a4944bc0c4794342c7b2470321a5586a94874d1c184baf2b2",
+  "checked_at_utc": "2026-12-25T03:01:49Z",
+  "data_sha256": "4571c0b93c493798afcb90404468a4b588f9e2153f5e8c2dbf722a88bfcf7e30",
   "forecast_mode": "UNVALIDATED_TECHNICAL_BASELINE_NO_MACRO_QUALITY_GATE",
-  "latest_synchronized_hour": "2026-12-24T22:00:00Z",
+  "latest_synchronized_hour": "2026-12-25T03:00:00Z",
   "market_venue": "KrakenSpot",
-  "new_prediction_ids": [],
-  "new_predictions": 0,
+  "new_prediction_ids": [
+    "KRAKEN-SPOT-XRP-1798167600-1h-v2.2"
+  ],
+  "new_predictions": 1,
   "quote_currency": "USDT",
   "real_orders_enabled": false,
   "source_host": "https://api.kraken.com",
@@ -18,7 +20,7 @@
       "baseline_accuracy": 0.496,
       "graded": 125,
       "hits": 31,
-      "published": 125
+      "published": 126
     },
     "3h": {
       "accuracy": 0.36957,
